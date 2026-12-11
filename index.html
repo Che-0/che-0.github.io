@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -171,60 +170,191 @@
                 </article>
 
             </div>
+
         </section>
 
         <!-- PROYECTOS -->
         <section class="section container" id="proyectos">
 
             <div class="section-heading">
-                <span class="section-number">03 / TRABAJO</span>
-                <h2>Proyectos destacados</h2>
-                <p>Algunos de mis repositorios y proyectos personales.</p>
+                <span class="section-number">03 / PROYECTOS</span>
+                <h2>Mis proyectos</h2>
             </div>
 
-            <div class="projects-grid">
+            <div class="project-filters" id="project-filters" role="group" aria-label="Filtrar proyectos">
+                <button type="button" class="filter-btn active" data-filter="all">Todos</button>
+                <button type="button" class="filter-btn" data-filter="web">Web / Django</button>
+                <button type="button" class="filter-btn" data-filter="security">Ciberseguridad</button>
+                <button type="button" class="filter-btn" data-filter="iot">IoT / ESP32</button>
+            </div>
 
-                <article class="project-card">
-                    <span class="project-label">01 / Proyecto</span>
-                    <h3>IPCLEANE</h3>
-                    <p>Proyecto personal de desarrollo de software.</p>
-                    <a href="https://github.com/Che-0/IPCLEANE"
-                       target="_blank" rel="noopener noreferrer">
-                        Ver repositorio ↗
-                    </a>
+            <div class="projects-grid" id="projects-grid">
+
+                <!-- Proyecto 1: BBVA Nexus -->
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="./img/image.png" alt="Vista previa de BBVA Nexus" loading="lazy" decoding="async">
+                        <span class="project-badge">Web / Django</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>BBVA Nexus</h3>
+                        <p>
+                            Plataforma Fintech B2B de tesorería corporativa y control de viáticos
+                            con autenticación OTP, PostgreSQL y pruebas de carga con k6.
+                        </p>
+                        <div class="project-tags">
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                            <span>Postman</span>
+                            <span>k6</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://nexus.che-0.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                Demo ↗
+                            </a>
+                            <a href="https://github.com/Che-0/bbva-nexus" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
                 </article>
 
-                <article class="project-card">
-                    <span class="project-label">02 / Proyecto</span>
-                    <h3>BesTools</h3>
-                    <p>Proyecto personal de desarrollo de herramientas.</p>
-                    <a href="https://github.com/Che-0/BesTools"
-                       target="_blank" rel="noopener noreferrer">
-                        Ver repositorio ↗
-                    </a>
+                <!-- Proyecto 2: DorkLab -->
+                <article class="project-card" data-category="security web">
+                    <div class="project-image">
+                        <img src="./img/image2.png" alt="Vista previa de DorkLab" loading="lazy" decoding="async">
+                        <span class="project-badge">Ciberseguridad</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>DorkLab</h3>
+                        <p>
+                            Plataforma web de OSINT pasivo con 300 Google Dorks en 20 categorías,
+                            sustitución dinámica de objetivos y glosario interactivo (100% local).
+                        </p>
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                            <span>OSINT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://che-0.dev/DorkLab/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                Demo ↗
+                            </a>
+                            <a href="https://github.com/Che-0/DorkLab" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
                 </article>
 
-                <article class="project-card">
-                    <span class="project-label">03 / Proyecto</span>
-                    <h3>BBVA Nexus</h3>
-                    <p>Proyecto de desarrollo de software.</p>
-                    <a href="https://github.com/Che-0/bbva-nexus"
-                       target="_blank" rel="noopener noreferrer">
-                        Ver repositorio ↗
-                    </a>
+                <!-- Proyecto 3: Transporte Público -->
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="./img/image3.png" alt="Vista previa de Transporte Público" loading="lazy" decoding="async">
+                        <span class="project-badge">Web / Django</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Transporte Público</h3>
+                        <p>
+                            Sistema web en Django para el monitoreo y telemetría en tiempo real
+                            de unidades de transporte público con mapas interactivos (Esri).
+                        </p>
+                        <div class="project-tags">
+                            <span>Django</span>
+                            <span>Esri Maps</span>
+                            <span>Render</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://transportepublico-mc12.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                Demo ↗
+                            </a>
+                            <a href="https://github.com/Che-0/TransportePublico" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
                 </article>
 
-                <article class="project-card">
-                    <span class="project-label">04 / Proyecto</span>
-                    <h3>Dork Project</h3>
-                    <p>Proyecto personal relacionado con tecnología.</p>
-                    <a href="https://github.com/Che-0/dork_project"
-                       target="_blank" rel="noopener noreferrer">
-                        Ver repositorio ↗
-                    </a>
+                <!-- Proyecto 4: BesTools -->
+                <article class="project-card" data-category="web security">
+                    <div class="project-image">
+                        <img src="./img/image.png" alt="Vista previa de BesTools" loading="lazy" decoding="async">
+                        <span class="project-badge">Web / Utilidades</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>BesTools</h3>
+                        <p>
+                            Directorio web curado de herramientas y utilidades digitales clasificadas
+                            para desarrollo, ciberseguridad y productividad.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://che-0.dev/BesTools/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                Demo ↗
+                            </a>
+                            <a href="https://github.com/Che-0/BesTools" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 5: ESP32-U-Tinaco -->
+                <article class="project-card" data-category="iot">
+                    <div class="project-image">
+                        <img src="./img/gato_esp.jpeg" alt="Monitor IoT de nivel de agua con ESP32" loading="lazy" decoding="async">
+                        <span class="project-badge">IoT / ESP32</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>ESP32-U-Tinaco</h3>
+                        <p>
+                            Monitor IoT de nivel de agua para tinacos con ESP32U, sensor ultrasónico,
+                            actualizaciones OTA (WebREPL) y alertas push vía ntfy.
+                        </p>
+                        <div class="project-tags">
+                            <span>MicroPython</span>
+                            <span>ESP32U</span>
+                            <span>ntfy</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Che-0/ESP32-U-Tinaco" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                GitHub ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 6: ESP-32 Display -->
+                <article class="project-card" data-category="iot">
+                    <div class="project-image">
+                        <img src="./img/gato_esp.jpeg" alt="Pantalla OLED SH1106 con ESP32" loading="lazy" decoding="async">
+                        <span class="project-badge">IoT / Python</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>ESP-32 Display 128x64 CLI</h3>
+                        <p>
+                            Pipeline CLI en Python para redimensionar imágenes por lotes y generar
+                            arreglos de bytes para pantallas OLED SH1106.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>MicroPython</span>
+                            <span>SH1106</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Che-0/Display-128-64-ESP-32" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                GitHub ↗
+                            </a>
+                        </div>
+                    </div>
                 </article>
 
             </div>
+
         </section>
 
         <!-- CONTACTO -->
