@@ -551,3 +551,61 @@ a {
         font-size: 1.9rem;
     }
 }
+
+/* ==========================
+   LABORATORIO IA
+========================== */
+
+.ai-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.ai-card {
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.ai-card:hover {
+    transform: translateY(-5px);
+    border-style: solid;
+    border-color: var(--primary);
+    background: var(--surface-hover);
+}
+
+.ai-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.ai-badge {
+    color: var(--primary);
+    font-family: monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.ai-icon {
+    color: var(--primary);
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+.ai-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.ai-card p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
